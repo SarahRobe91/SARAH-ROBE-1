@@ -28,6 +28,17 @@
     "categories-summer": {
       "type": "categories-summer",
       "blocks": {
+        "category_MDDtfW": {
+          "type": "category",
+          "settings": {
+            "collection": "boxe-de-noel",
+            "title": "BOX DE NOEL",
+            "subtitle": "",
+            "color": "rose",
+            "url": "shopify://collections/nos-envies-sucre",
+            "name": ""
+          }
+        },
         "category_PLJYhT": {
           "type": "category",
           "settings": {
@@ -50,17 +61,6 @@
             "name": ""
           }
         },
-        "category_MDDtfW": {
-          "type": "category",
-          "settings": {
-            "collection": "nos-caftans",
-            "title": "Nos robes",
-            "subtitle": "",
-            "color": "rose",
-            "url": "shopify://collections/nos-envies-sucre",
-            "name": ""
-          }
-        },
         "category_8ACgJN": {
           "type": "category",
           "settings": {
@@ -74,9 +74,9 @@
         }
       },
       "block_order": [
+        "category_MDDtfW",
         "category_PLJYhT",
         "category_xwLccx",
-        "category_MDDtfW",
         "category_8ACgJN"
       ],
       "custom_css": [
