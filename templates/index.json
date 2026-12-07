@@ -11,6 +11,7 @@
   "sections": {
     "hero_sarah_j8DDdh": {
       "type": "hero-sarah",
+      "disabled": true,
       "name": "Hero Sarah Robe",
       "settings": {
         "hero_image": "shopify://shop_images/WhatsApp_Image_2026-11-19_at_00.55.25.jpg",
@@ -23,6 +24,19 @@
         "cta1_url": "",
         "cta2_label": "",
         "cta2_url": ""
+      }
+    },
+    "featured_products_sarah_LQdNdT": {
+      "type": "featured-products-sarah",
+      "name": "Produits vedettes",
+      "settings": {
+        "script": "BOXE DE NOËL",
+        "heading": "Nos box de Noël",
+        "description": "Découvrez notre sélection de box de Noël.",
+        "collection": "boxe-de-noel",
+        "products_count": 6,
+        "cta_label": "Voir toutes les box de Noël",
+        "cta_url": "shopify://collections/boxe-de-noel"
       }
     },
     "categories-summer": {
@@ -42,7 +56,6 @@
         },
         "category_PLJYhT": {
           "type": "category",
-          "disabled": true,
           "settings": {
             "collection": "destockage",
             "title": "Nos robes de maison",
@@ -54,7 +67,6 @@
         },
         "category_xwLccx": {
           "type": "category",
-          "disabled": true,
           "settings": {
             "collection": "abayas",
             "title": "Nos abayas",
@@ -66,7 +78,6 @@
         },
         "category_8ACgJN": {
           "type": "category",
-          "disabled": true,
           "settings": {
             "collection": "pyjama",
             "title": "pyjamas",
@@ -83,7 +94,6 @@
         "category_xwLccx",
         "category_8ACgJN"
       ],
-      "disabled": true,
       "custom_css": [
         "h2 {display: none;}",
         ".section-label {display: none;}"
@@ -97,7 +107,7 @@
       "type": "perfume-section",
       "settings": {
         "script": "",
-        "heading": "nos produits",
+        "heading": "Nos produits",
         "description": "Des senteurs fraîches et élégantes.",
         "collection": "parfums"
       }
@@ -139,6 +149,7 @@
   },
   "order": [
     "hero_sarah_j8DDdh",
+    "featured_products_sarah_LQdNdT",
     "categories-summer",
     "perfume-section",
     "reviews-sarah",
