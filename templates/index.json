@@ -30,6 +30,7 @@
       "blocks": {
         "category_MDDtfW": {
           "type": "category",
+          "disabled": true,
           "settings": {
             "collection": "boxe-de-noel",
             "title": "BOX DE NOEL",
@@ -41,6 +42,7 @@
         },
         "category_PLJYhT": {
           "type": "category",
+          "disabled": true,
           "settings": {
             "collection": "destockage",
             "title": "Nos robes de maison",
@@ -52,6 +54,7 @@
         },
         "category_xwLccx": {
           "type": "category",
+          "disabled": true,
           "settings": {
             "collection": "abayas",
             "title": "Nos abayas",
@@ -63,6 +66,7 @@
         },
         "category_8ACgJN": {
           "type": "category",
+          "disabled": true,
           "settings": {
             "collection": "pyjama",
             "title": "pyjamas",
@@ -79,6 +83,7 @@
         "category_xwLccx",
         "category_8ACgJN"
       ],
+      "disabled": true,
       "custom_css": [
         "h2 {display: none;}",
         ".section-label {display: none;}"
@@ -92,7 +97,7 @@
       "type": "perfume-section",
       "settings": {
         "script": "",
-        "heading": "Nos parfums",
+        "heading": "nos produits",
         "description": "Des senteurs fraîches et élégantes.",
         "collection": "parfums"
       }
