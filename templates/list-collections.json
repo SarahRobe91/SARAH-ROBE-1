@@ -11,6 +11,7 @@
   "sections": {
     "main-list-collections-sarah": {
       "type": "main-list-collections-sarah",
+      "disabled": true,
       "settings": {
         "script": "explorez",
         "heading": "Toutes nos collections",

@@ -11,6 +11,7 @@
   "sections": {
     "main-collection-sarah": {
       "type": "main-collection-sarah",
+      "disabled": true,
       "settings": {
         "script_title": "Collection  2026",
         "products_per_page": 24,
