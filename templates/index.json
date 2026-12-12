@@ -56,6 +56,7 @@
         },
         "category_PLJYhT": {
           "type": "category",
+          "disabled": true,
           "settings": {
             "collection": "destockage",
             "title": "Nos robes de maison",
@@ -67,6 +68,7 @@
         },
         "category_xwLccx": {
           "type": "category",
+          "disabled": true,
           "settings": {
             "collection": "abayas",
             "title": "Nos abayas",
@@ -78,6 +80,7 @@
         },
         "category_8ACgJN": {
           "type": "category",
+          "disabled": true,
           "settings": {
             "collection": "pyjama",
             "title": "pyjamas",
@@ -105,6 +108,7 @@
     },
     "perfume-section": {
       "type": "perfume-section",
+      "disabled": true,
       "settings": {
         "script": "",
         "heading": "Nos produits",
